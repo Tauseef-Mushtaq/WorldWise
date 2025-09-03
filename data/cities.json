@@ -1,0 +1,112 @@
+{
+  "cities": [
+    {
+      "cityName": "Lisbon",
+      "country": "Portugal",
+      "emoji": "🇵🇰",
+      "date": "2027-10-31T15:59:59.138Z",
+      "notes": "My favorite city so far!",
+      "position": {
+        "lat": 38.727881642324164,
+        "lng": -9.140900099907554
+      },
+      "id": 73930385
+    },
+    {
+      "cityName": "Madrid",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2027-07-15T08:22:53.976Z",
+      "notes": "",
+      "position": {
+        "lat": 40.46635901755316,
+        "lng": -3.7133789062500004
+      },
+      "id": 17806751
+    },
+    {
+      "cityName": "Berlin",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2027-02-12T09:24:11.863Z",
+      "notes": "Amazing 😃",
+      "position": {
+        "lat": 52.53586782505711,
+        "lng": 13.376933665713324
+      },
+      "id": 98443197
+    },
+    {
+      "cityName": "Limerick",
+      "country": "Ireland",
+      "emoji": "🇮🇪",
+      "date": "2025-08-29T09:40:06.557Z",
+      "notes": "",
+      "position": {
+        "lat": "52.608794305776236",
+        "lng": "-8.624816220481966"
+      },
+      "id": 98443198
+    },
+    {
+      "cityName": "Mardan",
+      "country": "Pakistan",
+      "emoji": "🇵🇰",
+      "date": "2025-08-29T09:44:06.912Z",
+      "notes": "My homeTown",
+      "position": {
+        "lat": "34.18785547626519",
+        "lng": "72.0578862325028"
+      },
+      "id": 98443199
+    },
+    {
+      "cityName": "Islamabad",
+      "country": "Pakistan",
+      "emoji": "🇵🇰",
+      "date": "2025-07-27T09:50:46.000Z",
+      "notes": "",
+      "position": {
+        "lat": "33.65926775463125",
+        "lng": "73.06909010234232"
+      },
+      "id": 98443200
+    },
+    {
+      "cityName": "Karachi",
+      "country": "Pakistan",
+      "emoji": "🇵🇰",
+      "date": "2025-08-29T09:53:52.714Z",
+      "notes": "A nice trip",
+      "position": {
+        "lat": "24.78263688509038",
+        "lng": "67.00659259404469"
+      },
+      "id": 98443201
+    },
+    {
+      "cityName": "Quetta",
+      "country": "Pakistan",
+      "emoji": "🇵🇰",
+      "date": "2025-08-30T09:08:23.213Z",
+      "notes": "",
+      "position": {
+        "lat": "30.16883425559271",
+        "lng": "67.03256379003943"
+      },
+      "id": 98443203
+    },
+    {
+      "cityName": "Jaglot",
+      "country": "Pakistan",
+      "emoji": "🇵🇰",
+      "date": "2025-09-03T07:22:53.748Z",
+      "notes": "want to go there",
+      "position": {
+        "lat": "35.799425039820576",
+        "lng": "74.2433540079788"
+      },
+      "id": 98443204
+    }
+  ]
+}
