@@ -97,16 +97,28 @@
       "id": 98443203
     },
     {
-      "cityName": "Jaglot",
+      "cityName": "Faisalabad",
       "country": "Pakistan",
       "emoji": "🇵🇰",
-      "date": "2025-09-03T07:22:53.748Z",
-      "notes": "want to go there",
+      "date": "2025-09-03T09:54:36.065Z",
+      "notes": "",
       "position": {
-        "lat": "35.799425039820576",
-        "lng": "74.2433540079788"
+        "lat": "31.389040768973572",
+        "lng": "73.0568991468804"
       },
-      "id": 98443204
+      "id": 98443205
+    },
+    {
+      "cityName": "Peshawar",
+      "country": "Pakistan",
+      "emoji": "🇵🇰",
+      "date": "2025-09-04T03:24:45.595Z",
+      "notes": "The World of Pathans",
+      "position": {
+        "lat": "34.0331738664309",
+        "lng": "71.57539374187552"
+      },
+      "id": 98443206
     }
   ]
 }
